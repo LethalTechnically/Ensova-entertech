@@ -6,7 +6,7 @@ Changes made to the Ensova website (3 December 2026)
 4. Removed two developer notes that were visible on the live Services and Projects pages.
 5. Contact form prepared for Formspree: added name attributes, a hidden honeypot field against spam,
    and honest messages (it no longer says "received" when nothing was sent).
-   TO DO: create a free form at formspree.io and replace YOUR_FORM_ID in contact.html.
+   Connected to Formspree (form mvkrpgbp) on 3 December 2026.
 6. Added a Privacy Notice page (privacy.html), linked from the form's consent checkbox and the footer.
    TO DO: Mr. Singh must approve the wording.
 7. Removed the four social media icons that linked to "#". Add them back when the client supplies the links.
