@@ -1,0 +1,18 @@
+Changes made to the Ensova website (3 December 2026)
+
+1. Photos, banners and certificates converted to WebP and compressed (largest file now 180 KB; the three certificates went from about 620-665 KB each to under 50 KB).
+2. Hero and banner images preloaded; certificate and client-logo images lazy-loaded.
+3. Removed the stray "ø" character under the certificates on the Home page.
+4. Removed two developer notes that were visible on the live Services and Projects pages.
+5. Contact form prepared for Formspree: added name attributes, a hidden honeypot field against spam,
+   and honest messages (it no longer says "received" when nothing was sent).
+   TO DO: create a free form at formspree.io and replace YOUR_FORM_ID in contact.html.
+6. Added a Privacy Notice page (privacy.html), linked from the form's consent checkbox and the footer.
+   TO DO: Mr. Singh must approve the wording.
+7. Removed the four social media icons that linked to "#". Add them back when the client supplies the links.
+
+Still needed from the client: real phone number and email, the correct contact person,
+HSE text, social media links, renewed ISO certificates (current ones expire 06.12.2026).
+8. Phones get a smaller hero image (hero-mobile.webp, 800 px wide).
+9. The slideshow loads each photo only when it is about to be shown, instead of all five at once.
+10. Project tag text darkened to #1555CC so it passes the 4.5:1 contrast check (it was 3.9:1).
